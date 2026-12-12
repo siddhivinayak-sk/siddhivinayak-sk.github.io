@@ -1,3 +1,9 @@
+- name: Dev Utils
+  repo: dev-utils
+  category: Developer tools
+  technology: Kotlin / Swing
+  description: A cross-platform desktop toolbox for encoding, formatting, conversion, security, cryptography, PDF, network tasks, and more, with a bundled Java runtime.
+
 - name: Scrum Poker
   repo: scrum-poker
   category: Collaboration and AI

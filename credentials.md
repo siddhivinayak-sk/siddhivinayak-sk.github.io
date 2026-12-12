@@ -27,7 +27,6 @@ permalink: /credentials/
 ## Certifications
 
 - Microsoft Certified: Azure AI Fundamentals, AI-901
-- Microsoft AI Skills Fest 2026
 - AWS Certified Developer - Associate, DVA-C02
 - AWS Partner: Technical Accredited
 - Microsoft Certified: Azure Data Engineer Associate, DP-203
@@ -42,3 +41,8 @@ permalink: /credentials/
 - Microsoft Certified: Azure Developer Associate
 - Microsoft Certified: DevOps Engineer Expert
 - Microsoft Certified: Azure Virtual Desktop Specialty
+
+## Participations 
+
+- Microsoft AI Skills Fest 2026
+- Microsoft Cloud and AI Bootcamp 2025
